@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Estimación de kilos de miel por colmena y comparación de una red neuronal con una regresión lineal.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Predicción de producción apícola | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#perfil">Sobre mí</a>
+            <a href="index.html#competencias">Competencias</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Idioma">
+                <a href="colmenas.html" lang="es" hreflang="es" aria-current="page">ES</a>
+                <a href="colmenas.en.html" lang="en" hreflang="en" >EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
+        <p class="eyebrow">Agroalimentación · Regresión</p><h1>Predicción de producción apícola</h1><p class="lede">Estimación de kilos de miel por colmena y comparación de una red neuronal con una regresión lineal.</p><ul class="tags"><li>Python</li><li>scikit-learn</li><li>MLP</li><li>Matplotlib</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Mejora una red neuronal la estimación de producción frente a un modelo lineal?</h2><p>Caso con 5.000 registros de colmenas. El objetivo fue estimar kilos de miel por temporada a partir de variables climáticas y de las colmenas.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Revisar valores nulos, duplicados y categorías.</li><li>Reservar 1.000 colmenas para prueba y ajustar el escalado en entrenamiento.</li><li>Comparar el MLP con una regresión lineal sobre exactamente las mismas colmenas.</li></ol></section>
+          <section><h2>Resultados</h2><p>El MAE pasó de 4,45 kg con la regresión lineal a 3,61 kg con el MLP, una reducción del 18,9 % en esta partición.</p></section>
+          <section class="case-image"><h2>Ver gráfico de evaluación</h2>
+       <figure><a href="assets/produccion-colmenas.png"><img src="assets/produccion-colmenas.png" alt="Predicción de miel frente a producción observada en el conjunto de prueba." loading="lazy"></a>
+       <figcaption>Predicción de miel frente a producción observada en el conjunto de prueba.</figcaption></figure></section>
+          <section><h2>Aplicación y alcance</h2><p>El gráfico de valores reales y estimados permite localizar errores por tramo de producción antes de usar las predicciones para planificar.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence mini amber"><figcaption>Error de producción (MAE)</figcaption><div class="mini-row"><span>Lineal</span><div class="track"><span style="--v:89.00%"></span></div><strong>4,45 kg</strong></div><div class="mini-row"><span>MLP</span><div class="track"><span style="--v:72.20%"></span></div><strong>3,61 kg</strong></div></figure>
+          <section class="files"><h2>Archivos del caso</h2><ul><li><a href="assets/evaluacion-colmenas.csv" download>Resultados comparados</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Otros proyectos</h2><ul><li><a href="mercados.html">Explorador de mercados</a></li><li><a href="aerolinea.html">Operaciones de una aerolínea</a></li><li><a href="walmart.html">Priorización de una campaña Walmart</a></li><li><a href="hoteleria.html">Cancelaciones y gasto en hotelería</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.html#contacto">Contacto</a>
+    </div></footer></body>
+</html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Business Intelligence, SQL, Python y proyectos de análisis de datos.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Portfolio de Data Analytics | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#perfil">Sobre mí</a>
+            <a href="index.html#competencias">Competencias</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Idioma">
+                <a href="index.html" lang="es" hreflang="es" aria-current="page">ES</a>
+                <a href="index.en.html" lang="en" hreflang="en" >EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="hero"><div class="wrap hero-grid">
+        <div><p class="eyebrow">Data Analyst <span class="sep">/</span> Business Intelligence</p>
+        <h1>Francesc<br>Oliver Calero<span>.</span></h1>
+        <p class="lede">Más de tres años en gestión de calidad y seguridad alimentaria. Combino esa experiencia en indicadores, auditoría y mejora de procesos con SQL, Power BI y Python.</p>
+        <div class="actions"><a class="button primary" href="#proyectos">Ver proyectos</a><a class="button secondary" href="https://www.linkedin.com/in/francescolivercalero/">Ver LinkedIn</a></div></div>
+        <aside class="hero-panel" aria-label="Trayectoria">
+          <p class="panel-label">EXPERIENCIA PROFESIONAL</p>
+          <div class="panel-number">3<span>+</span></div>
+          <p class="panel-text">años en calidad y mejora de procesos</p>
+          <div class="panel-rule"></div>
+          <dl><div><dt>Operaciones</dt><dd>Excel · SAP S/4HANA</dd></div>
+          <div><dt>Análisis de datos</dt><dd>SQL · Power BI · Python</dd></div></dl>
+        </aside>
+      </div></section>
+
+      <section class="work wrap" id="proyectos" aria-labelledby="project-title">
+        <div class="section-top"><div><p class="eyebrow">Portfolio de proyectos</p>
+        <h2 id="project-title">Proyectos seleccionados</h2></div>
+        <p>Casos del bootcamp con la pregunta de negocio, el análisis y los resultados que lo respaldan.</p></div>
+        <article class="spotlight">
+          <div class="spot-copy"><p class="eyebrow">Proyecto final · Series temporales</p><h3>Explorador de mercados</h3><p>Aplicación Streamlit para explorar acciones del IBEX 35 y S&P 500, simular carteras y comparar el error de los modelos.</p>
+            <ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>Series temporales</li></ul>
+            <a class="button primary" href="mercados.html">Ver proyecto final</a></div>
+          <figure class="evidence market" data-market>
+          <div class="chart-head"><figcaption>Error medio por horizonte
+          <small>MAE del retorno · puntos porcentuales</small></figcaption>
+          <label><span class="sr-only">Seleccionar mercado</span><select data-market-select disabled><option value="ibex">IBEX 35</option><option value="sp500">S&amp;P 500 beta</option></select></label></div>
+          <div class="legend"><span>Red neuronal</span><span>Último cierre</span></div>
+          <table><thead class="sr-only"><tr><th>Horizonte</th><th>Red neuronal</th><th>Último cierre</th></tr></thead><tbody><tr><th scope="row">1 sesión</th>
+              <td><i style="--v:13.889%"></i><span>1,25</span></td>
+              <td><i style="--v:13.667%"></i><span>1,23</span></td></tr><tr><th scope="row">5 sesiones</th>
+              <td><i style="--v:31.111%"></i><span>2,80</span></td>
+              <td><i style="--v:29.889%"></i><span>2,69</span></td></tr><tr><th scope="row">10 sesiones</th>
+              <td><i style="--v:46.000%"></i><span>4,14</span></td>
+              <td><i style="--v:42.667%"></i><span>3,84</span></td></tr><tr><th scope="row">20 sesiones</th>
+              <td><i style="--v:64.667%"></i><span>5,82</span></td>
+              <td><i style="--v:61.111%"></i><span>5,50</span></td></tr></tbody></table>
+          <p class="chart-note" data-market-note aria-live="polite">35 acciones · 134 fechas de prueba por acción y horizonte</p>
+        </figure>
+        </article>
+        <div class="filters" data-filters hidden aria-label="Filtrar casos">
+          <button type="button" data-filter="all" aria-pressed="true">Todos los casos</button>
+          <button type="button" data-filter="bi" aria-pressed="false">SQL &amp; BI</button>
+          <button type="button" data-filter="ml" aria-pressed="false">Modelos predictivos</button>
+        </div>
+        <div class="case-grid"><article class="card" data-category="bi">
+        <figure class="evidence mini blue"><figcaption>Vuelos con más retraso · minutos</figcaption><div class="mini-row"><span>BOG–MAD</span><div class="track"><span style="--v:100.00%"></span></div><strong>140</strong></div><div class="mini-row"><span>JFK–MAD</span><div class="track"><span style="--v:67.86%"></span></div><strong>95</strong></div><div class="mini-row"><span>MAD–LHR</span><div class="track"><span style="--v:14.29%"></span></div><strong>20</strong></div></figure>
+        <div class="card-content"><p class="eyebrow">Business Intelligence · Operaciones</p>
+        <h3><a href="aerolinea.html">Operaciones de una aerolínea</a></h3><p>Un informe ejecutivo que cruza reservas y operaciones para comparar ingresos, ocupación y retrasos por ruta.</p>
+        <p class="card-metric"><strong>29,8 %</strong><span>ocupación comercial</span></p>
+        <a class="text-link" href="aerolinea.html">Leer caso completo<span class="sr-only"> · Operaciones de una aerolínea</span></a></div>
+    </article><article class="card" data-category="bi ml">
+        <figure class="evidence mini amber"><figcaption>Tasa de compra observada</figcaption><div class="mini-row"><span>Top 10 %</span><div class="track"><span style="--v:78.80%"></span></div><strong>39,4 %</strong></div><div class="mini-row"><span>Base</span><div class="track"><span style="--v:29.80%"></span></div><strong>14,9 %</strong></div></figure>
+        <div class="card-content"><p class="eyebrow">Marketing analytics · Clasificación</p>
+        <h3><a href="walmart.html">Priorización de una campaña Walmart</a></h3><p>Ranking de clientes por propensión de compra y estimación de gasto para decidir a quién contactar con un presupuesto limitado.</p>
+        <p class="card-metric"><strong>2,65×</strong><span>tasa de compra observada frente a la base</span></p>
+        <a class="text-link" href="walmart.html">Leer caso completo<span class="sr-only"> · Priorización de una campaña Walmart</span></a></div>
+    </article><article class="card" data-category="ml">
+        <figure class="evidence mini teal"><figcaption>Error de gasto extra (MAE)</figcaption><div class="mini-row"><span>Mediana</span><div class="track"><span style="--v:85.54%"></span></div><strong>213,85 €</strong></div><div class="mini-row"><span>XGBoost</span><div class="track"><span style="--v:26.45%"></span></div><strong>66,13 €</strong></div></figure>
+        <div class="card-content"><p class="eyebrow">Hotelería · Modelos predictivos</p>
+        <h3><a href="hoteleria.html">Cancelaciones y gasto en hotelería</a></h3><p>Dos decisiones antes del check-in: a qué reservas pedir confirmación y a qué huéspedes priorizar para una oferta de servicios.</p>
+        <p class="card-metric"><strong>−69 %</strong><span>MAE de gasto frente a la mediana</span></p>
+        <a class="text-link" href="hoteleria.html">Leer caso completo<span class="sr-only"> · Cancelaciones y gasto en hotelería</span></a></div>
+    </article><article class="card" data-category="ml">
+        <figure class="evidence mini amber"><figcaption>Error de producción (MAE)</figcaption><div class="mini-row"><span>Lineal</span><div class="track"><span style="--v:89.00%"></span></div><strong>4,45 kg</strong></div><div class="mini-row"><span>MLP</span><div class="track"><span style="--v:72.20%"></span></div><strong>3,61 kg</strong></div></figure>
+        <div class="card-content"><p class="eyebrow">Agroalimentación · Regresión</p>
+        <h3><a href="colmenas.html">Predicción de producción apícola</a></h3><p>Estimación de kilos de miel por colmena y comparación de una red neuronal con una regresión lineal.</p>
+        <p class="card-metric"><strong>3,61 kg</strong><span>de error absoluto medio en prueba</span></p>
+        <a class="text-link" href="colmenas.html">Leer caso completo<span class="sr-only"> · Predicción de producción apícola</span></a></div>
+    </article></div>
+      </section>
+
+      <section class="about" id="perfil"><div class="wrap about-grid">
+        <div><p class="eyebrow">Sobre mí</p>
+        <h2>De la gestión de calidad al análisis de datos</h2>
+        <p>Trabajo con datos desde que empecé a seguir indicadores de calidad, investigar incidencias y preparar auditorías. En el bootcamp de NEOLAND amplié ese trabajo al análisis de negocio, la inteligencia empresarial y la evaluación de modelos.</p>
+        <p>Graduado en Enología por la Universitat Rovira i Virgili y máster en integración de sistemas de calidad, seguridad y medioambiente por IL3–Universitat de Barcelona.</p>
+        <p class="language-note">Catalán y castellano nativos · Inglés B2</p></div>
+        <ol class="timeline" aria-label="Experiencia y formación"><li><div><strong>Lluch Essence</strong><time>Ene–jun 2026</time></div><h3>Técnico de calidad y seguridad alimentaria</h3><p>Definición y seguimiento de KPI con Excel y SAP S/4HANA. Coordinación de auditorías, revisión de procedimientos y análisis de causas de incidencias.</p></li><li><div><strong>Celler Masroig</strong><time>2023–2025</time></div><h3>Responsable de calidad</h3><p>Diseño e implantación de un sistema integrado de calidad, medioambiente y seguridad alimentaria. Gestión de incidencias y apoyo a auditorías de seguimiento.</p></li><li><div><strong>NEOLAND</strong><time>2026</time></div><h3>Bootcamp de Data Analytics</h3><p>Análisis exploratorio con Python, consultas SQL, visualización en Power BI y proyecto final de series temporales con Streamlit.</p></li></ol>
+      </div></section>
+
+      <section class="skills wrap" id="competencias"><p class="eyebrow">Herramientas y métodos</p>
+        <h2>Competencias</h2><div class="skills-grid"><article><h3>Datos y consultas</h3><p>Extraigo, limpio y valido datos antes de definir indicadores.</p><ul class="tags"><li>SQL Server</li><li>Python</li><li>pandas</li><li>Excel</li></ul></article><article><h3>Business Intelligence</h3><p>Modelo datos y diseño informes para operaciones y marketing.</p><ul class="tags"><li>Power BI</li><li>Power Query</li><li>DAX</li><li>Matplotlib</li></ul></article><article><h3>Modelos predictivos</h3><p>Comparo modelos con referencias simples y reviso el error en prueba.</p><ul class="tags"><li>scikit-learn</li><li>XGBoost</li><li>Streamlit</li></ul></article><article><h3>Calidad y procesos</h3><p>Hago seguimiento de KPI, auditorías y acciones correctivas.</p><ul class="tags"><li>SAP S/4HANA</li><li>ISO 9001</li><li>ISO 14001</li><li>ISO 22000</li></ul></article></div></section>
+      <section class="contact" id="contacto"><div class="wrap contact-inner"><div><p class="eyebrow">Contacto profesional</p>
+        <h2>Hablemos por LinkedIn</h2></div><a class="button primary" href="https://www.linkedin.com/in/francescolivercalero/">Abrir LinkedIn</a></div></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.html#contacto">Contacto</a>
+    </div></footer></body>
+</html>

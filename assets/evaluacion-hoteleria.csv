@@ -1,0 +1,5 @@
+indicador,modelo_o_comparacion,valor,unidad
+mae_gasto,mediana,213.85,EUR
+mae_gasto,XGBoost,66.13,EUR
+cancelaciones_adicionales,umbral_040_vs_050,31,reservas
+falsas_alarmas_adicionales,umbral_040_vs_050,38,reservas

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Predicting kilograms of honey per hive and comparing a neural network with linear regression.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Honey production forecasting | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Skip to content</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.en.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.en.html#proyectos">Projects</a>
+            <a href="index.en.html#perfil">About</a>
+            <a href="index.en.html#competencias">Skills</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Language">
+                <a href="colmenas.html" lang="es" hreflang="es" >ES</a>
+                <a href="colmenas.en.html" lang="en" hreflang="en" aria-current="page">EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.en.html#proyectos">All projects</a>
+        <p class="eyebrow">Agri-food · Regression</p><h1>Honey production forecasting</h1><p class="lede">Predicting kilograms of honey per hive and comparing a neural network with linear regression.</p><ul class="tags"><li>Python</li><li>scikit-learn</li><li>MLP</li><li>Matplotlib</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Business question</p><h2>Does a neural network improve yield estimates over a linear model?</h2><p>A case with 5,000 hive records. The goal was to estimate seasonal honey production from climate and hive characteristics.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Check missing values, duplicates and categorical variables.</li><li>Hold out 1,000 hives for testing and fit scaling on the training set.</li><li>Compare the MLP with linear regression on the same hives.</li></ol></section>
+          <section><h2>Findings</h2><p>MAE fell from 4.45 kg with linear regression to 3.61 kg with the MLP, an 18.9% reduction on this split.</p></section>
+          <section class="case-image"><h2>View evaluation chart</h2>
+       <figure><a href="assets/produccion-colmenas.png"><img src="assets/produccion-colmenas.png" alt="Predicted versus observed honey production on the test set." loading="lazy"></a>
+       <figcaption>Predicted versus observed honey production on the test set.</figcaption></figure></section>
+          <section><h2>Application and scope</h2><p>The actual-versus-predicted chart shows where errors occur across the yield range before the model is used for planning.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence mini amber"><figcaption>Production error (MAE)</figcaption><div class="mini-row"><span>Linear</span><div class="track"><span style="--v:89.00%"></span></div><strong>4.45 kg</strong></div><div class="mini-row"><span>MLP</span><div class="track"><span style="--v:72.20%"></span></div><strong>3.61 kg</strong></div></figure>
+          <section class="files"><h2>Project files</h2><ul><li><a href="assets/evaluacion-colmenas.csv" download>Model comparison data</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Other projects</h2><ul><li><a href="mercados.en.html">Market explorer</a></li><li><a href="aerolinea.en.html">Airline operations</a></li><li><a href="walmart.en.html">Walmart campaign targeting</a></li><li><a href="hoteleria.en.html">Hotel cancellations and spending</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.en.html#contacto">Contact</a>
+    </div></footer></body>
+</html>

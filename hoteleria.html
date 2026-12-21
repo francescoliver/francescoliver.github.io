@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dos decisiones antes del check-in: a qué reservas pedir confirmación y a qué huéspedes priorizar para una oferta de servicios.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Cancelaciones y gasto en hotelería | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#perfil">Sobre mí</a>
+            <a href="index.html#competencias">Competencias</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Idioma">
+                <a href="hoteleria.html" lang="es" hreflang="es" aria-current="page">ES</a>
+                <a href="hoteleria.en.html" lang="en" hreflang="en" >EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
+        <p class="eyebrow">Hotelería · Modelos predictivos</p><h1>Cancelaciones y gasto en hotelería</h1><p class="lede">Dos decisiones antes del check-in: a qué reservas pedir confirmación y a qué huéspedes priorizar para una oferta de servicios.</p><ul class="tags"><li>Python</li><li>pandas</li><li>Regresión logística</li><li>XGBoost</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cómo actuar antes de que el huésped llegue?</h2><p>El ejercicio parte de 3.500 reservas únicas tras eliminar duplicados. Para cada modelo elegí las variables que se podían conocer antes del check-in.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Comparar umbrales de regresión logística según las detecciones y las falsas alarmas.</li><li>Entrenar XGBoost con las reservas efectivas, conservando el gasto de cero euros.</li><li>Ordenar por gasto estimado y simular el envío de ofertas al 20 % priorizado.</li></ol></section>
+          <section><h2>Resultados</h2><p>El MAE del gasto pasó de 213,85 € al usar la mediana a 66,13 € con XGBoost. En cancelaciones, bajar el umbral de 0,50 a 0,40 detectó 31 casos adicionales y generó 38 falsas alarmas más.</p></section>
+          
+          <section><h2>Aplicación y alcance</h2><p>Usaría el riesgo de cancelación para priorizar confirmaciones y el gasto estimado para segmentar campañas. Validaría el umbral de cancelaciones en otra muestra antes de adoptarlo.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence mini teal"><figcaption>Error de gasto extra (MAE)</figcaption><div class="mini-row"><span>Mediana</span><div class="track"><span style="--v:85.54%"></span></div><strong>213,85 €</strong></div><div class="mini-row"><span>XGBoost</span><div class="track"><span style="--v:26.45%"></span></div><strong>66,13 €</strong></div></figure>
+          <section class="files"><h2>Archivos del caso</h2><ul><li><a href="assets/evaluacion-hoteleria.csv" download>Métricas de los modelos</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Otros proyectos</h2><ul><li><a href="mercados.html">Explorador de mercados</a></li><li><a href="aerolinea.html">Operaciones de una aerolínea</a></li><li><a href="walmart.html">Priorización de una campaña Walmart</a></li><li><a href="colmenas.html">Predicción de producción apícola</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.html#contacto">Contacto</a>
+    </div></footer></body>
+</html>

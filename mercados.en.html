@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A Streamlit app to explore IBEX 35 and S&amp;P 500 stocks, simulate portfolios and compare model errors.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Market explorer | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Skip to content</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.en.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.en.html#proyectos">Projects</a>
+            <a href="index.en.html#perfil">About</a>
+            <a href="index.en.html#competencias">Skills</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Language">
+                <a href="mercados.html" lang="es" hreflang="es" >ES</a>
+                <a href="mercados.en.html" lang="en" hreflang="en" aria-current="page">EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.en.html#proyectos">All projects</a>
+        <p class="eyebrow">Capstone · Time series</p><h1>Market explorer</h1><p class="lede">A Streamlit app to explore IBEX 35 and S&P 500 stocks, simulate portfolios and compare model errors.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>Time series</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Business question</p><h2>How much does a neural network add over carrying forward the last close?</h2><p>The project brings together a stock explorer, a portfolio simulator and a results panel. The S&P 500 beta covers ten selected stocks and a separate portfolio in USD.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Prepare daily closing prices and horizons from 1 to 20 trading sessions.</li><li>Split training and testing by date. Compare assets on common starting dates within each market.</li><li>Train one network per asset and horizon. Compare return error with a baseline that predicts a 0% return.</li></ol></section>
+          <section><h2>Findings</h2><p>At five sessions, the IBEX 35 network averaged 2.80 percentage points of MAE versus 2.69 for the last-close baseline. The baseline had lower MAE at all four horizons shown.</p></section>
+          <section class="case-image"><h2>View Streamlit prototype</h2>
+       <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Screenshot of the early prototype using simulated data." loading="lazy"></a>
+       <figcaption>Screenshot of the early prototype using simulated data.</figcaption></figure></section>
+          <section><h2>Application and scope</h2><p>I would show historical error alongside each forecast scenario. The simulator allows fractional shares and excludes fees, taxes and dividends.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence market" data-market>
+          <div class="chart-head"><figcaption>Mean error by horizon
+          <small>Return MAE · percentage points</small></figcaption>
+          <label><span class="sr-only">Select market</span><select data-market-select disabled><option value="ibex">IBEX 35</option><option value="sp500">S&amp;P 500 beta</option></select></label></div>
+          <div class="legend"><span>Neural network</span><span>Last close</span></div>
+          <table><thead class="sr-only"><tr><th>Horizon</th><th>Neural network</th><th>Last close</th></tr></thead><tbody><tr><th scope="row">1 session</th>
+              <td><i style="--v:13.889%"></i><span>1.25</span></td>
+              <td><i style="--v:13.667%"></i><span>1.23</span></td></tr><tr><th scope="row">5 sessions</th>
+              <td><i style="--v:31.111%"></i><span>2.80</span></td>
+              <td><i style="--v:29.889%"></i><span>2.69</span></td></tr><tr><th scope="row">10 sessions</th>
+              <td><i style="--v:46.000%"></i><span>4.14</span></td>
+              <td><i style="--v:42.667%"></i><span>3.84</span></td></tr><tr><th scope="row">20 sessions</th>
+              <td><i style="--v:64.667%"></i><span>5.82</span></td>
+              <td><i style="--v:61.111%"></i><span>5.50</span></td></tr></tbody></table>
+          <p class="chart-note" data-market-note aria-live="polite">35 stocks · 134 test dates per stock and horizon</p>
+        </figure>
+          <section class="files"><h2>Project files</h2><ul><li><a href="assets/resultados-mercados.csv" download>Results by horizon</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Other projects</h2><ul><li><a href="aerolinea.en.html">Airline operations</a></li><li><a href="walmart.en.html">Walmart campaign targeting</a></li><li><a href="hoteleria.en.html">Hotel cancellations and spending</a></li><li><a href="colmenas.en.html">Honey production forecasting</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.en.html#contacto">Contact</a>
+    </div></footer></body>
+</html>

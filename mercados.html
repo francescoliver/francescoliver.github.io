@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aplicación Streamlit para explorar acciones del IBEX 35 y S&amp;P 500, simular carteras y comparar el error de los modelos.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Explorador de mercados | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#perfil">Sobre mí</a>
+            <a href="index.html#competencias">Competencias</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Idioma">
+                <a href="mercados.html" lang="es" hreflang="es" aria-current="page">ES</a>
+                <a href="mercados.en.html" lang="en" hreflang="en" >EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
+        <p class="eyebrow">Proyecto final · Series temporales</p><h1>Explorador de mercados</h1><p class="lede">Aplicación Streamlit para explorar acciones del IBEX 35 y S&P 500, simular carteras y comparar el error de los modelos.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>Series temporales</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cuánto aporta una red neuronal frente a repetir el último cierre?</h2><p>El proyecto reúne un explorador de empresas, un simulador de cartera y un panel de resultados. La beta de S&P 500 trabaja con una selección de diez acciones y una cartera independiente en USD.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Preparar cierres diarios y horizontes de 1 a 20 sesiones.</li><li>Separar entrenamiento y prueba por fechas. Comparar activos sobre fechas de partida comunes dentro de cada mercado.</li><li>Entrenar una red por activo y horizonte. Medir su error en retornos frente a proyectar un retorno del 0 %.</li></ol></section>
+          <section><h2>Resultados</h2><p>A cinco sesiones, la red obtuvo 2,80 puntos porcentuales de MAE medio en el IBEX 35 frente a 2,69 de repetir el último cierre. La referencia obtuvo menor MAE en los cuatro horizontes mostrados.</p></section>
+          <section class="case-image"><h2>Ver prototipo de Streamlit</h2>
+       <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Captura del prototipo inicial con datos simulados." loading="lazy"></a>
+       <figcaption>Captura del prototipo inicial con datos simulados.</figcaption></figure></section>
+          <section><h2>Aplicación y alcance</h2><p>Para presentar una previsión, mostraría el error histórico junto al escenario. La simulación ilustra escenarios con acciones fraccionarias y excluye comisiones, impuestos y dividendos.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence market" data-market>
+          <div class="chart-head"><figcaption>Error medio por horizonte
+          <small>MAE del retorno · puntos porcentuales</small></figcaption>
+          <label><span class="sr-only">Seleccionar mercado</span><select data-market-select disabled><option value="ibex">IBEX 35</option><option value="sp500">S&amp;P 500 beta</option></select></label></div>
+          <div class="legend"><span>Red neuronal</span><span>Último cierre</span></div>
+          <table><thead class="sr-only"><tr><th>Horizonte</th><th>Red neuronal</th><th>Último cierre</th></tr></thead><tbody><tr><th scope="row">1 sesión</th>
+              <td><i style="--v:13.889%"></i><span>1,25</span></td>
+              <td><i style="--v:13.667%"></i><span>1,23</span></td></tr><tr><th scope="row">5 sesiones</th>
+              <td><i style="--v:31.111%"></i><span>2,80</span></td>
+              <td><i style="--v:29.889%"></i><span>2,69</span></td></tr><tr><th scope="row">10 sesiones</th>
+              <td><i style="--v:46.000%"></i><span>4,14</span></td>
+              <td><i style="--v:42.667%"></i><span>3,84</span></td></tr><tr><th scope="row">20 sesiones</th>
+              <td><i style="--v:64.667%"></i><span>5,82</span></td>
+              <td><i style="--v:61.111%"></i><span>5,50</span></td></tr></tbody></table>
+          <p class="chart-note" data-market-note aria-live="polite">35 acciones · 134 fechas de prueba por acción y horizonte</p>
+        </figure>
+          <section class="files"><h2>Archivos del caso</h2><ul><li><a href="assets/resultados-mercados.csv" download>Resultados por horizonte</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Otros proyectos</h2><ul><li><a href="aerolinea.html">Operaciones de una aerolínea</a></li><li><a href="walmart.html">Priorización de una campaña Walmart</a></li><li><a href="hoteleria.html">Cancelaciones y gasto en hotelería</a></li><li><a href="colmenas.html">Predicción de producción apícola</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.html#contacto">Contacto</a>
+    </div></footer></body>
+</html>

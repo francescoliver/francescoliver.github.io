@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Two decisions before check-in: which bookings to reconfirm and which guests to prioritize for a service offer.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Hotel cancellations and spending | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Skip to content</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.en.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.en.html#proyectos">Projects</a>
+            <a href="index.en.html#perfil">About</a>
+            <a href="index.en.html#competencias">Skills</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Language">
+                <a href="hoteleria.html" lang="es" hreflang="es" >ES</a>
+                <a href="hoteleria.en.html" lang="en" hreflang="en" aria-current="page">EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.en.html#proyectos">All projects</a>
+        <p class="eyebrow">Hospitality · Predictive models</p><h1>Hotel cancellations and spending</h1><p class="lede">Two decisions before check-in: which bookings to reconfirm and which guests to prioritize for a service offer.</p><ul class="tags"><li>Python</li><li>pandas</li><li>Logistic regression</li><li>XGBoost</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Business question</p><h2>How can the hotel act before guests arrive?</h2><p>The exercise starts with 3,500 unique bookings after removing duplicates. For each model I selected features available before check-in.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Compare logistic regression thresholds by detections and false alarms.</li><li>Train XGBoost on completed stays, keeping zero-spend guests.</li><li>Rank guests by estimated spending and simulate outreach to the top 20%.</li></ol></section>
+          <section><h2>Findings</h2><p>Spend MAE dropped from €213.85 with the median to €66.13 with XGBoost. For cancellations, lowering the threshold from 0.50 to 0.40 identified 31 additional cases and added 38 false alarms.</p></section>
+          
+          <section><h2>Application and scope</h2><p>I would use cancellation risk to prioritize confirmations and expected spending to segment offers. I would validate the cancellation threshold on a separate sample before adopting it.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence mini teal"><figcaption>Extra-spend error (MAE)</figcaption><div class="mini-row"><span>Median</span><div class="track"><span style="--v:85.54%"></span></div><strong>€213.85</strong></div><div class="mini-row"><span>XGBoost</span><div class="track"><span style="--v:26.45%"></span></div><strong>€66.13</strong></div></figure>
+          <section class="files"><h2>Project files</h2><ul><li><a href="assets/evaluacion-hoteleria.csv" download>Model evaluation data</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Other projects</h2><ul><li><a href="mercados.en.html">Market explorer</a></li><li><a href="aerolinea.en.html">Airline operations</a></li><li><a href="walmart.en.html">Walmart campaign targeting</a></li><li><a href="colmenas.en.html">Honey production forecasting</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.en.html#contacto">Contact</a>
+    </div></footer></body>
+</html>

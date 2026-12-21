@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Un informe ejecutivo que cruza reservas y operaciones para comparar ingresos, ocupación y retrasos por ruta.">
+    <meta name="theme-color" content="#eaf0fa">
+    <title>Operaciones de una aerolínea | Francesc Oliver Calero</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="datos-mercados.js"></script>
+    <script defer src="portfolio.js"></script>
+</head>
+<body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <header class="site-header"><div class="wrap header-inner">
+        <a class="brand" href="index.html"><span class="mark">FO</span><span>Francesc Oliver</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html#proyectos">Proyectos</a>
+            <a href="index.html#perfil">Sobre mí</a>
+            <a href="index.html#competencias">Competencias</a>
+        </nav>
+        <div class="header-right">
+            <div class="locale" aria-label="Idioma">
+                <a href="aerolinea.html" lang="es" hreflang="es" aria-current="page">ES</a>
+                <a href="aerolinea.en.html" lang="en" hreflang="en" >EN</a>
+            </div>
+            <a class="header-contact" href="https://www.linkedin.com/in/francescolivercalero/">LinkedIn</a>
+        </div>
+    </div></header><main id="inicio">
+      <section class="case-hero"><div class="wrap">
+        <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
+        <p class="eyebrow">Business Intelligence · Operaciones</p><h1>Operaciones de una aerolínea</h1><p class="lede">Un informe ejecutivo que cruza reservas y operaciones para comparar ingresos, ocupación y retrasos por ruta.</p><ul class="tags"><li>SQL Server</li><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+      </div></section>
+      <div class="wrap case-layout">
+        <div class="narrative">
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Qué rutas aportan ingresos y dónde se concentra el retraso?</h2><p>Caso académico de enero y febrero de 2026 con 35 reservas y 12 vuelos. La consulta en SQL Server consolida las tablas y conserva los vuelos operados sin ventas.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Normalizar textos y tipar importes y fechas.</li><li>Separar capacidad y retraso a nivel de vuelo de los ingresos a nivel de reserva.</li><li>Construir medidas DAX y filtros por mes, ruta y estado en Power BI.</li></ol></section>
+          <section><h2>Resultados</h2><p>Se vendieron 31 de 104 plazas y la ocupación comercial fue del 29,8 %, incluidos los no-shows. BOG–MAD y JFK–MAD sumaron 235 de los 285 minutos de retraso.</p></section>
+          
+          <section><h2>Aplicación y alcance</h2><p>Revisaría la demanda de MAD–LHR, que vendió 3 de 24 plazas, y las dos incidencias más largas. Para evaluar rentabilidad por ruta harían falta costes.</p></section>
+        </div>
+        <aside class="case-side">
+          <figure class="evidence mini blue"><figcaption>Vuelos con más retraso · minutos</figcaption><div class="mini-row"><span>BOG–MAD</span><div class="track"><span style="--v:100.00%"></span></div><strong>140</strong></div><div class="mini-row"><span>JFK–MAD</span><div class="track"><span style="--v:67.86%"></span></div><strong>95</strong></div><div class="mini-row"><span>MAD–LHR</span><div class="track"><span style="--v:14.29%"></span></div><strong>20</strong></div></figure>
+          <section class="files"><h2>Archivos del caso</h2><ul><li><a href="assets/extraccion-aerolinea.sql" download>Consulta SQL</a> <span>SQL</span></li><li><a href="assets/operaciones-aerolinea.csv" download>Métricas por canal</a> <span>CSV</span></li></ul></section>
+        </aside>
+      </div>
+      <section class="wrap more"><h2>Otros proyectos</h2><ul><li><a href="mercados.html">Explorador de mercados</a></li><li><a href="walmart.html">Priorización de una campaña Walmart</a></li><li><a href="hoteleria.html">Cancelaciones y gasto en hotelería</a></li><li><a href="colmenas.html">Predicción de producción apícola</a></li></ul></section>
+    </main><footer><div class="wrap footer-inner">
+        <span>Francesc Oliver Calero <span class="sep">/</span> Data Analyst</span>
+        <a href="index.html#contacto">Contacto</a>
+    </div></footer></body>
+</html>
