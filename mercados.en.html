@@ -37,7 +37,7 @@
           <section><p class="eyebrow">Business question</p><h2>How much does a neural network add over carrying forward the last close?</h2><p>The project brings together a stock explorer, a portfolio simulator and a results panel. The S&P 500 beta covers ten selected stocks and a separate portfolio in USD.</p></section>
           <section><h2>Method</h2><ol class="method"><li>Prepare daily closing prices and horizons from 1 to 20 trading sessions.</li><li>Split training and testing by date. Compare assets on common starting dates within each market.</li><li>Train one network per asset and horizon. Compare return error with a baseline that predicts a 0% return.</li></ol></section>
           <section><h2>Findings</h2><p>At five sessions, the IBEX 35 network averaged 2.80 percentage points of MAE versus 2.69 for the last-close baseline. The baseline had lower MAE at all four horizons shown.</p></section>
-          <section class="case-image"><h2>View Streamlit prototype</h2>
+          <section class="case-image" id="dashboard"><h2>View Streamlit prototype</h2>
        <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Screenshot of the early prototype using simulated data." loading="lazy"></a>
        <figcaption>Screenshot of the early prototype using simulated data.</figcaption></figure></section>
           <section><h2>Application and scope</h2><p>I would show historical error alongside each forecast scenario. The simulator allows fractional shares and excludes fees, taxes and dividends.</p></section>
@@ -59,6 +59,10 @@
               <td><i style="--v:61.111%"></i><span>5.50</span></td></tr></tbody></table>
           <p class="chart-note" data-market-note aria-live="polite">35 stocks · 134 test dates per stock and horizon</p>
         </figure>
+          <section class="demo-access"><h2>App demo</h2>
+        <p>Public release in preparation. Demo available on request.</p>
+        <a class="text-link" href="https://www.linkedin.com/in/francescolivercalero/">Request a demo on LinkedIn</a>
+        </section>
           <section class="files"><h2>Project files</h2><ul><li><a href="assets/resultados-mercados.csv" download>Results by horizon</a> <span>CSV</span></li></ul></section>
         </aside>
       </div>

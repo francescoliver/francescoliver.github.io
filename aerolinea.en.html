@@ -37,13 +37,14 @@
           <section><p class="eyebrow">Business question</p><h2>Which routes generate revenue, and where are delays concentrated?</h2><p>A January–February 2026 academic case with 35 bookings and 12 flights. The SQL Server query combines the tables and retains operated flights with zero sales.</p></section>
           <section><h2>Method</h2><ol class="method"><li>Standardize text and apply date and amount data types.</li><li>Separate flight-level capacity and delay from booking-level revenue.</li><li>Build DAX measures and Power BI filters by month, route and flight status.</li></ol></section>
           <section><h2>Findings</h2><p>31 of 104 seats were sold, giving a 29.8% commercial load factor including no-shows. BOG–MAD and JFK–MAD accounted for 235 of 285 delay minutes.</p></section>
-          <section class="case-image"><h2>Power BI dashboard</h2>
+          <section class="case-image" id="dashboard"><h2>Power BI dashboard</h2>
        <figure><a href="assets/dashboard-aerolinea.pdf"><img src="assets/dashboard-aerolinea.png" alt="Preview of the original report on revenue, load factor and punctuality from January to February 2026. Open the image to view the full PDF." loading="lazy"></a>
        <figcaption>Preview of the original report on revenue, load factor and punctuality from January to February 2026. Open the image to view the full PDF.</figcaption></figure></section>
           <section><h2>Application and scope</h2><p>I would review demand for MAD–LHR, which sold 3 of 24 seats, and investigate the two longest delays. Route profitability would require cost data.</p></section>
         </div>
         <aside class="case-side">
           <figure class="evidence mini blue"><figcaption>Longest flight delays · minutes</figcaption><div class="mini-row"><span>BOG–MAD</span><div class="track"><span style="--v:100.00%"></span></div><strong>140</strong></div><div class="mini-row"><span>JFK–MAD</span><div class="track"><span style="--v:67.86%"></span></div><strong>95</strong></div><div class="mini-row"><span>MAD–LHR</span><div class="track"><span style="--v:14.29%"></span></div><strong>20</strong></div></figure>
+          
           <section class="files"><h2>Project files</h2><ul><li><a href="assets/dashboard-aerolinea.pdf" download>Power BI dashboard</a> <span>PDF</span></li><li><a href="assets/extraccion-aerolinea.sql" download>SQL query</a> <span>SQL</span></li><li><a href="assets/operaciones-aerolinea.csv" download>Metrics by channel</a> <span>CSV</span></li></ul></section>
         </aside>
       </div>

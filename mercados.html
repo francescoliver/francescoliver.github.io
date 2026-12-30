@@ -37,7 +37,7 @@
           <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cuánto aporta una red neuronal frente a repetir el último cierre?</h2><p>El proyecto reúne un explorador de empresas, un simulador de cartera y un panel de resultados. La beta de S&P 500 trabaja con una selección de diez acciones y una cartera independiente en USD.</p></section>
           <section><h2>Método</h2><ol class="method"><li>Preparar cierres diarios y horizontes de 1 a 20 sesiones.</li><li>Separar entrenamiento y prueba por fechas. Comparar activos sobre fechas de partida comunes dentro de cada mercado.</li><li>Entrenar una red por activo y horizonte. Medir su error en retornos frente a proyectar un retorno del 0 %.</li></ol></section>
           <section><h2>Resultados</h2><p>A cinco sesiones, la red obtuvo 2,80 puntos porcentuales de MAE medio en el IBEX 35 frente a 2,69 de repetir el último cierre. La referencia obtuvo menor MAE en los cuatro horizontes mostrados.</p></section>
-          <section class="case-image"><h2>Ver prototipo de Streamlit</h2>
+          <section class="case-image" id="dashboard"><h2>Ver prototipo de Streamlit</h2>
        <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Captura del prototipo inicial con datos simulados." loading="lazy"></a>
        <figcaption>Captura del prototipo inicial con datos simulados.</figcaption></figure></section>
           <section><h2>Aplicación y alcance</h2><p>Para presentar una previsión, mostraría el error histórico junto al escenario. La simulación ilustra escenarios con acciones fraccionarias y excluye comisiones, impuestos y dividendos.</p></section>
@@ -59,6 +59,10 @@
               <td><i style="--v:61.111%"></i><span>5,50</span></td></tr></tbody></table>
           <p class="chart-note" data-market-note aria-live="polite">35 acciones · 134 fechas de prueba por acción y horizonte</p>
         </figure>
+          <section class="demo-access"><h2>Demo de la aplicación</h2>
+        <p>Publicación en preparación. Demo disponible bajo demanda.</p>
+        <a class="text-link" href="https://www.linkedin.com/in/francescolivercalero/">Solicitar una demo por LinkedIn</a>
+        </section>
           <section class="files"><h2>Archivos del caso</h2><ul><li><a href="assets/resultados-mercados.csv" download>Resultados por horizonte</a> <span>CSV</span></li></ul></section>
         </aside>
       </div>

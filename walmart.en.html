@@ -37,13 +37,14 @@
           <section><p class="eyebrow">Business question</p><h2>How can we choose which 10% of customers to contact first?</h2><p>The exercise uses a test sample of 14,000 customers. I distinguished purchase probability from expected spend if a customer buys.</p></section>
           <section><h2>Method</h2><ol class="method"><li>Compare logistic regression and XGBoost for propensity and buyer capture at the top of the ranking.</li><li>Rank the test set and select the 1,400 customers with the highest propensity.</li><li>Present reach, estimated spend and buyer concentration in Power BI.</li></ol></section>
           <section><h2>Findings</h2><p>Logistic regression found 552 buyers within the 1,400 selected customers. Their observed purchase rate was 39.4% versus 14.9% overall.</p></section>
-          <section class="case-image"><h2>View campaign analysis</h2>
-       <figure><a href="assets/campana-walmart.png"><img src="assets/campana-walmart.png" alt="Dashboard mockup based on aggregated results." loading="lazy"></a>
-       <figcaption>Dashboard mockup based on aggregated results.</figcaption></figure></section>
+          <section class="case-image" id="dashboard"><h2>Power BI dashboard</h2>
+       <figure><a href="assets/dashboard-walmart.png"><img src="assets/dashboard-walmart.png" alt="Preview of the original report with campaign metrics, purchase propensity and estimated spend by segment." loading="lazy"></a>
+       <figcaption>Preview of the original report with campaign metrics, purchase propensity and estimated spend by segment.</figcaption></figure></section>
           <section><h2>Application and scope</h2><p>The ranking guides contact allocation. Measuring incremental sales attributable to the offer would require a control group.</p></section>
         </div>
         <aside class="case-side">
           <figure class="evidence mini amber"><figcaption>Observed purchase rate</figcaption><div class="mini-row"><span>Top 10 %</span><div class="track"><span style="--v:78.80%"></span></div><strong>39.4%</strong></div><div class="mini-row"><span>Overall</span><div class="track"><span style="--v:29.80%"></span></div><strong>14.9%</strong></div></figure>
+          
           <section class="files"><h2>Project files</h2><ul><li><a href="assets/captacion-walmart.csv" download>Gains curve data</a> <span>CSV</span></li><li><a href="assets/medidas-walmart.dax" download>DAX measures</a> <span>DAX</span></li></ul></section>
         </aside>
       </div>
