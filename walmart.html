@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
         <p class="eyebrow">Marketing analytics · Clasificación</p><h1>Priorización de una campaña Walmart</h1><p class="lede">Ranking de clientes por propensión de compra y estimación de gasto para decidir a quién contactar con un presupuesto limitado.</p><ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Power BI</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/walmart-marketing-analytics/blob/main/README.md">Ver README en GitHub</a><a class="button secondary" href="#dashboard">Ver dashboard</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Resultados clave</h2>
+        <dl>
+          <div><dt>Clientes priorizados</dt><dd>1.400</dd></div>
+          <div><dt>Tasa de compra del grupo priorizado</dt><dd>39,4 %</dd></div>
+          <div><dt>Compradores de prueba en el top 10 %</dt><dd>26,5 %</dd></div>
+          <div><dt>Error medio del gasto estimado</dt><dd>14,41 USD</dd></div>
+        </dl>
+        <p>En la muestra de prueba, el 10 % priorizado incluía a 552 de los 2.084 compradores. La tasa de compra fue 2,65 veces la tasa general del 14,9 %.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cómo elegir al 10 % de clientes que conviene contactar primero?</h2><p>El ejercicio usa una muestra de prueba de 14.000 clientes. Separé la probabilidad de compra del gasto esperado si el cliente compra.</p></section>
-          <section><h2>Método</h2><ol class="method"><li>Comparar regresión logística y XGBoost por propensión y captación en los primeros puestos.</li><li>Ordenar el conjunto de prueba y seleccionar los 1.400 clientes con mayor propensión.</li><li>Representar el alcance, el gasto estimado y la concentración de compradores en Power BI.</li></ol></section>
-          <section><h2>Resultados</h2><p>La regresión logística identificó 552 compradores en el grupo de 1.400. La tasa observada fue del 39,4 % frente al 14,9 % general.</p></section>
           <section class="case-image" id="dashboard"><h2>Dashboard de Power BI</h2>
        <figure><a href="assets/dashboard-walmart.png"><img src="assets/dashboard-walmart.png" alt="Vista del informe original con indicadores de campaña, propensión de compra y gasto estimado por segmento." loading="lazy"></a>
        <figcaption>Vista del informe original con indicadores de campaña, propensión de compra y gasto estimado por segmento.</figcaption></figure></section>
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cómo elegir al 10 % de clientes que conviene contactar primero?</h2><p>El ejercicio usa una muestra de prueba de 14.000 clientes. Separé la probabilidad de compra del gasto esperado si el cliente compra.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Entrenar la regresión logística con compradores y no compradores, y evaluar el ranking en una muestra de prueba estratificada.</li><li>Ordenar por probabilidad de compra y medir la captación con distintos porcentajes de contacto.</li><li>Estimar el gasto con una regresión lineal entrenada y evaluada con compradores reales. Mostrar los resultados en Power BI.</li></ol></section>
           <section><h2>Aplicación y alcance</h2><p>El ranking ayuda a asignar un presupuesto de contactos. Para medir ventas adicionales atribuibles a la campaña, compararía la oferta con un grupo de control.</p></section>
         </div>
         <aside class="case-side">

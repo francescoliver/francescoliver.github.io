@@ -31,12 +31,22 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
         <p class="eyebrow">Hotelería · Modelos predictivos</p><h1>Cancelaciones y gasto en hotelería</h1><p class="lede">Dos decisiones antes del check-in: a qué reservas pedir confirmación y a qué huéspedes priorizar para una oferta de servicios.</p><ul class="tags"><li>Python</li><li>pandas</li><li>Regresión logística</li><li>XGBoost</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/analitica-hotelera/blob/main/README.md">Ver README en GitHub</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Resultados clave</h2>
+        <dl>
+          <div><dt>Error medio de gasto con XGBoost</dt><dd>66,13 €</dd></div>
+          <div><dt>Reducción del error frente a la mediana</dt><dd>69,1 %</dd></div>
+          <div><dt>Cancelaciones y no-shows detectados</dt><dd>+31</dd></div>
+          <div><dt>Falsas alarmas con umbral de 0,40</dt><dd>+38</dd></div>
+        </dl>
+        <p>El error de referencia era de 213,85 €. Los cambios en detecciones y falsas alarmas comparan el umbral de 0,40 con el de 0,50 sobre la misma muestra de prueba.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
           <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cómo actuar antes de que el huésped llegue?</h2><p>El ejercicio parte de 3.500 reservas únicas tras eliminar duplicados. Para cada modelo elegí las variables que se podían conocer antes del check-in.</p></section>
-          <section><h2>Método</h2><ol class="method"><li>Comparar umbrales de regresión logística según las detecciones y las falsas alarmas.</li><li>Entrenar XGBoost con las reservas efectivas, conservando el gasto de cero euros.</li><li>Ordenar por gasto estimado y simular el envío de ofertas al 20 % priorizado.</li></ol></section>
-          <section><h2>Resultados</h2><p>El MAE del gasto pasó de 213,85 € al usar la mediana a 66,13 € con XGBoost. En cancelaciones, bajar el umbral de 0,50 a 0,40 detectó 31 casos adicionales y generó 38 falsas alarmas más.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Revisar duplicados, categorías y antelaciones negativas, y usar variables disponibles antes del check-in.</li><li>Comparar los umbrales de 0,40, 0,50 y 0,60 de la regresión logística con sus matrices de confusión.</li><li>Estimar el gasto con XGBoost sobre estancias efectivas, incluidas las de cero euros, y priorizar el 20 % con mayor gasto estimado.</li></ol></section>
           
           <section><h2>Aplicación y alcance</h2><p>Usaría el riesgo de cancelación para priorizar confirmaciones y el gasto estimado para segmentar campañas. Validaría el umbral de cancelaciones en otra muestra antes de adoptarlo.</p></section>
         </div>

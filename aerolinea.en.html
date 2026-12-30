@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.en.html#proyectos">All projects</a>
         <p class="eyebrow">Business Intelligence · Operations</p><h1>Airline operations</h1><p class="lede">An executive report combining bookings and flight operations to compare revenue, load and delays by route.</p><ul class="tags"><li>SQL Server</li><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/operaciones-aerolinea/blob/main/README.md">Read the README on GitHub</a><a class="button secondary" href="#dashboard">View dashboard</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Key results</h2>
+        <dl>
+          <div><dt>Actual revenue</dt><dd>26,320</dd></div>
+          <div><dt>Potential lost revenue</dt><dd>1,450</dd></div>
+          <div><dt>Commercial load factor</dt><dd>29.8%</dd></div>
+          <div><dt>Delay share from two routes</dt><dd>82.5%</dd></div>
+        </dl>
+        <p>31 of 104 seats were sold, including no-shows. BOG–MAD and JFK–MAD accounted for 235 of 285 delay minutes. Web bookings generated 12,900 in actual revenue. Amounts are shown in dataset units.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Business question</p><h2>Which routes generate revenue, and where are delays concentrated?</h2><p>A January–February 2026 academic case with 35 bookings and 12 flights. The SQL Server query combines the tables and retains operated flights with zero sales.</p></section>
-          <section><h2>Method</h2><ol class="method"><li>Standardize text and apply date and amount data types.</li><li>Separate flight-level capacity and delay from booking-level revenue.</li><li>Build DAX measures and Power BI filters by month, route and flight status.</li></ol></section>
-          <section><h2>Findings</h2><p>31 of 104 seats were sold, giving a 29.8% commercial load factor including no-shows. BOG–MAD and JFK–MAD accounted for 235 of 285 delay minutes.</p></section>
           <section class="case-image" id="dashboard"><h2>Power BI dashboard</h2>
        <figure><a href="assets/dashboard-aerolinea.pdf"><img src="assets/dashboard-aerolinea.png" alt="Preview of the original report on revenue, load factor and punctuality from January to February 2026. Open the image to view the full PDF." loading="lazy"></a>
        <figcaption>Preview of the original report on revenue, load factor and punctuality from January to February 2026. Open the image to view the full PDF.</figcaption></figure></section>
+          <section><p class="eyebrow">Business question</p><h2>Which routes generate revenue, and where are delays concentrated?</h2><p>A January–February 2026 academic case with 35 bookings and 12 flights. The SQL Server query combines the tables and retains operated flights with zero sales.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Join flights, bookings and passengers with <code>LEFT JOIN</code> to retain operated flights with zero sales.</li><li>Calculate revenue per booking and capacity and delays per unique flight to avoid double counting.</li><li>Prepare the data in Excel and Power Query, then build DAX measures and filters in Power BI.</li></ol></section>
           <section><h2>Application and scope</h2><p>I would review demand for MAD–LHR, which sold 3 of 24 seats, and investigate the two longest delays. Route profitability would require cost data.</p></section>
         </div>
         <aside class="case-side">

@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.en.html#proyectos">All projects</a>
         <p class="eyebrow">Marketing analytics · Classification</p><h1>Walmart campaign targeting</h1><p class="lede">Purchase propensity and spend estimates to decide which customers to contact within a limited campaign budget.</p><ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Power BI</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/walmart-marketing-analytics/blob/main/README.md">Read the README on GitHub</a><a class="button secondary" href="#dashboard">View dashboard</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Key results</h2>
+        <dl>
+          <div><dt>Prioritized customers</dt><dd>1,400</dd></div>
+          <div><dt>Purchase rate in the selected group</dt><dd>39.4%</dd></div>
+          <div><dt>Share of test buyers in the top 10%</dt><dd>26.5%</dd></div>
+          <div><dt>Mean absolute spend error</dt><dd>USD 14.41</dd></div>
+        </dl>
+        <p>In the test sample, the top 10% included 552 of 2,084 buyers. Their purchase rate was 2.65 times the overall rate of 14.9%.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Business question</p><h2>How can we choose which 10% of customers to contact first?</h2><p>The exercise uses a test sample of 14,000 customers. I distinguished purchase probability from expected spend if a customer buys.</p></section>
-          <section><h2>Method</h2><ol class="method"><li>Compare logistic regression and XGBoost for propensity and buyer capture at the top of the ranking.</li><li>Rank the test set and select the 1,400 customers with the highest propensity.</li><li>Present reach, estimated spend and buyer concentration in Power BI.</li></ol></section>
-          <section><h2>Findings</h2><p>Logistic regression found 552 buyers within the 1,400 selected customers. Their observed purchase rate was 39.4% versus 14.9% overall.</p></section>
           <section class="case-image" id="dashboard"><h2>Power BI dashboard</h2>
        <figure><a href="assets/dashboard-walmart.png"><img src="assets/dashboard-walmart.png" alt="Preview of the original report with campaign metrics, purchase propensity and estimated spend by segment." loading="lazy"></a>
        <figcaption>Preview of the original report with campaign metrics, purchase propensity and estimated spend by segment.</figcaption></figure></section>
+          <section><p class="eyebrow">Business question</p><h2>How can we choose which 10% of customers to contact first?</h2><p>The exercise uses a test sample of 14,000 customers. I distinguished purchase probability from expected spend if a customer buys.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Train logistic regression with buyers and non-buyers and evaluate the ranking on a stratified test set.</li><li>Rank by purchase probability and measure buyer capture at different outreach levels.</li><li>Fit and evaluate a linear spending model on observed buyers. Present the results in Power BI.</li></ol></section>
           <section><h2>Application and scope</h2><p>The ranking guides contact allocation. Measuring incremental sales attributable to the offer would require a control group.</p></section>
         </div>
         <aside class="case-side">

@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.en.html#proyectos">All projects</a>
         <p class="eyebrow">Agri-food · Regression</p><h1>Honey production forecasting</h1><p class="lede">Predicting kilograms of honey per hive and comparing a neural network with linear regression.</p><ul class="tags"><li>Python</li><li>scikit-learn</li><li>MLP</li><li>Matplotlib</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/produccion-apicola/blob/main/README.md">Read the README on GitHub</a><a class="button secondary" href="#dashboard">View evaluation chart</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Key results</h2>
+        <dl>
+          <div><dt>Mean absolute error per hive</dt><dd>3.61 kg</dd></div>
+          <div><dt>Error reduction versus linear regression</dt><dd>18.9%</dd></div>
+          <div><dt>Neural network test R²</dt><dd>0.781</dd></div>
+          <div><dt>Hives evaluated in the test set</dt><dd>1,000</dd></div>
+        </dl>
+        <p>Linear regression had a mean absolute error of 4.45 kg. Shuffling spring temperature, climate region or nectar-producing plant area produced the largest increases in the network’s error.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Business question</p><h2>Does a neural network improve yield estimates over a linear model?</h2><p>A case with 5,000 hive records. The goal was to estimate seasonal honey production from climate and hive characteristics.</p></section>
-          <section><h2>Method</h2><ol class="method"><li>Check missing values, duplicates and categorical variables.</li><li>Hold out 1,000 hives for testing and fit scaling on the training set.</li><li>Compare the MLP with linear regression on the same hives.</li></ol></section>
-          <section><h2>Findings</h2><p>MAE fell from 4.45 kg with linear regression to 3.61 kg with the MLP, an 18.9% reduction on this split.</p></section>
-          <section class="case-image"><h2>View evaluation chart</h2>
+          <section class="case-image" id="dashboard"><h2>View evaluation chart</h2>
        <figure><a href="assets/produccion-colmenas.png"><img src="assets/produccion-colmenas.png" alt="Predicted versus observed honey production on the test set." loading="lazy"></a>
        <figcaption>Predicted versus observed honey production on the test set.</figcaption></figure></section>
+          <section><p class="eyebrow">Business question</p><h2>Does a neural network improve yield estimates over a linear model?</h2><p>A case with 5,000 hive records. The goal was to estimate seasonal honey production from climate and hive characteristics.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Check missing values and duplicates, drop the hive ID, and encode climate region and hive type.</li><li>Hold out 1,000 hives for testing and fit the scaler on the 4,000 training hives.</li><li>Compare a 100- and 50-unit MLP with early stopping against linear regression on the same test sample.</li></ol></section>
           <section><h2>Application and scope</h2><p>The actual-versus-predicted chart shows where errors occur across the yield range before the model is used for planning.</p></section>
         </div>
         <aside class="case-side">

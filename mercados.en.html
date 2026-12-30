@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.en.html#proyectos">All projects</a>
         <p class="eyebrow">Capstone · Time series</p><h1>Market explorer</h1><p class="lede">A Streamlit app to explore IBEX 35 and S&P 500 stocks, simulate portfolios and compare model errors.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>Time series</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/explorador-de-mercados/blob/main/README.md">Read the README on GitHub</a><a class="button secondary" href="#dashboard">View prototype</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Key results</h2>
+        <dl>
+          <div><dt>IBEX 35 · neural network</dt><dd>2.804 pp</dd></div>
+          <div><dt>IBEX 35 · last close</dt><dd>2.686 pp</dd></div>
+          <div><dt>S&amp;P 500 beta · neural network</dt><dd>3.879 pp</dd></div>
+          <div><dt>S&amp;P 500 beta · last close</dt><dd>3.878 pp</dd></div>
+        </dl>
+        <p>Mean absolute return error at five sessions, in percentage points. Carrying forward the last close produced a lower error at each of the four evaluated horizons in both markets.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Business question</p><h2>How much does a neural network add over carrying forward the last close?</h2><p>The project brings together a stock explorer, a portfolio simulator and a results panel. The S&P 500 beta covers ten selected stocks and a separate portfolio in USD.</p></section>
-          <section><h2>Method</h2><ol class="method"><li>Prepare daily closing prices and horizons from 1 to 20 trading sessions.</li><li>Split training and testing by date. Compare assets on common starting dates within each market.</li><li>Train one network per asset and horizon. Compare return error with a baseline that predicts a 0% return.</li></ol></section>
-          <section><h2>Findings</h2><p>At five sessions, the IBEX 35 network averaged 2.80 percentage points of MAE versus 2.69 for the last-close baseline. The baseline had lower MAE at all four horizons shown.</p></section>
           <section class="case-image" id="dashboard"><h2>View Streamlit prototype</h2>
        <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Screenshot of the early prototype using simulated data." loading="lazy"></a>
        <figcaption>Screenshot of the early prototype using simulated data.</figcaption></figure></section>
+          <section><p class="eyebrow">Business question</p><h2>How much does a neural network add over carrying forward the last close?</h2><p>The project brings together a stock explorer, a portfolio simulator and a results panel. The S&P 500 beta covers ten selected stocks and a separate portfolio in USD.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Prepare daily closing prices and horizons from 1 to 20 trading sessions.</li><li>Split training and testing by date. Compare assets on common starting dates within each market.</li><li>Train one network per asset and horizon. Compare return error with a baseline that predicts a 0% return.</li></ol></section>
           <section><h2>Application and scope</h2><p>I would show historical error alongside each forecast scenario. The simulator allows fractional shares and excludes fees, taxes and dividends.</p></section>
         </div>
         <aside class="case-side">

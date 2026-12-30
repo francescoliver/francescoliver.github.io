@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
         <p class="eyebrow">Business Intelligence · Operaciones</p><h1>Operaciones de una aerolínea</h1><p class="lede">Un informe ejecutivo que cruza reservas y operaciones para comparar ingresos, ocupación y retrasos por ruta.</p><ul class="tags"><li>SQL Server</li><li>Power BI</li><li>DAX</li><li>Power Query</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/operaciones-aerolinea/blob/main/README.md">Ver README en GitHub</a><a class="button secondary" href="#dashboard">Ver dashboard</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Resultados clave</h2>
+        <dl>
+          <div><dt>Ingreso real</dt><dd>26.320</dd></div>
+          <div><dt>Ingreso perdido potencial</dt><dd>1.450</dd></div>
+          <div><dt>Ocupación comercial</dt><dd>29,8 %</dd></div>
+          <div><dt>Retraso concentrado en dos rutas</dt><dd>82,5 %</dd></div>
+        </dl>
+        <p>Se vendieron 31 de 104 plazas, incluidos los no-shows. BOG–MAD y JFK–MAD sumaron 235 de los 285 minutos de retraso. Web aportó 12.900 de ingreso real. Los importes se expresan en las unidades del dataset.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Qué rutas aportan ingresos y dónde se concentra el retraso?</h2><p>Caso académico de enero y febrero de 2026 con 35 reservas y 12 vuelos. La consulta en SQL Server consolida las tablas y conserva los vuelos operados sin ventas.</p></section>
-          <section><h2>Método</h2><ol class="method"><li>Normalizar textos y tipar importes y fechas.</li><li>Separar capacidad y retraso a nivel de vuelo de los ingresos a nivel de reserva.</li><li>Construir medidas DAX y filtros por mes, ruta y estado en Power BI.</li></ol></section>
-          <section><h2>Resultados</h2><p>Se vendieron 31 de 104 plazas y la ocupación comercial fue del 29,8 %, incluidos los no-shows. BOG–MAD y JFK–MAD sumaron 235 de los 285 minutos de retraso.</p></section>
           <section class="case-image" id="dashboard"><h2>Dashboard de Power BI</h2>
        <figure><a href="assets/dashboard-aerolinea.pdf"><img src="assets/dashboard-aerolinea.png" alt="Vista del informe original con ingresos, ocupación y puntualidad de enero a febrero de 2026. Abre la imagen para ver el PDF completo." loading="lazy"></a>
        <figcaption>Vista del informe original con ingresos, ocupación y puntualidad de enero a febrero de 2026. Abre la imagen para ver el PDF completo.</figcaption></figure></section>
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Qué rutas aportan ingresos y dónde se concentra el retraso?</h2><p>Caso académico de enero y febrero de 2026 con 35 reservas y 12 vuelos. La consulta en SQL Server consolida las tablas y conserva los vuelos operados sin ventas.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Consolidar vuelos, reservas y pasajeros con <code>LEFT JOIN</code> para incluir vuelos operados sin ventas.</li><li>Calcular ingresos por reserva y capacidad y retraso por vuelo único para evitar duplicidades.</li><li>Preparar los datos en Excel y Power Query y construir medidas DAX y filtros en Power BI.</li></ol></section>
           <section><h2>Aplicación y alcance</h2><p>Revisaría la demanda de MAD–LHR, que vendió 3 de 24 plazas, y las dos incidencias más largas. Para evaluar rentabilidad por ruta harían falta costes.</p></section>
         </div>
         <aside class="case-side">

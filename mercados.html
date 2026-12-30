@@ -31,15 +31,25 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.html#proyectos">Todos los proyectos</a>
         <p class="eyebrow">Proyecto final · Series temporales</p><h1>Explorador de mercados</h1><p class="lede">Aplicación Streamlit para explorar acciones del IBEX 35 y S&P 500, simular carteras y comparar el error de los modelos.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>Series temporales</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/explorador-de-mercados/blob/main/README.md">Ver README en GitHub</a><a class="button secondary" href="#dashboard">Ver prototipo</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Resultados clave</h2>
+        <dl>
+          <div><dt>IBEX 35 · red neuronal</dt><dd>2,804 pp</dd></div>
+          <div><dt>IBEX 35 · último cierre</dt><dd>2,686 pp</dd></div>
+          <div><dt>S&amp;P 500 beta · red neuronal</dt><dd>3,879 pp</dd></div>
+          <div><dt>S&amp;P 500 beta · último cierre</dt><dd>3,878 pp</dd></div>
+        </dl>
+        <p>Error absoluto medio del retorno a cinco sesiones, en puntos porcentuales. Repetir el último cierre obtuvo menor error en los cuatro horizontes evaluados en ambos mercados.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
-          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cuánto aporta una red neuronal frente a repetir el último cierre?</h2><p>El proyecto reúne un explorador de empresas, un simulador de cartera y un panel de resultados. La beta de S&P 500 trabaja con una selección de diez acciones y una cartera independiente en USD.</p></section>
-          <section><h2>Método</h2><ol class="method"><li>Preparar cierres diarios y horizontes de 1 a 20 sesiones.</li><li>Separar entrenamiento y prueba por fechas. Comparar activos sobre fechas de partida comunes dentro de cada mercado.</li><li>Entrenar una red por activo y horizonte. Medir su error en retornos frente a proyectar un retorno del 0 %.</li></ol></section>
-          <section><h2>Resultados</h2><p>A cinco sesiones, la red obtuvo 2,80 puntos porcentuales de MAE medio en el IBEX 35 frente a 2,69 de repetir el último cierre. La referencia obtuvo menor MAE en los cuatro horizontes mostrados.</p></section>
           <section class="case-image" id="dashboard"><h2>Ver prototipo de Streamlit</h2>
        <figure><a href="assets/prototipo-ibex.jpg"><img src="assets/prototipo-ibex.jpg" alt="Captura del prototipo inicial con datos simulados." loading="lazy"></a>
        <figcaption>Captura del prototipo inicial con datos simulados.</figcaption></figure></section>
+          <section><p class="eyebrow">Pregunta de negocio</p><h2>¿Cuánto aporta una red neuronal frente a repetir el último cierre?</h2><p>El proyecto reúne un explorador de empresas, un simulador de cartera y un panel de resultados. La beta de S&P 500 trabaja con una selección de diez acciones y una cartera independiente en USD.</p></section>
+          <section><h2>Método</h2><ol class="method"><li>Preparar cierres diarios y horizontes de 1 a 20 sesiones.</li><li>Separar entrenamiento y prueba por fechas. Comparar activos sobre fechas de partida comunes dentro de cada mercado.</li><li>Entrenar una red por activo y horizonte. Medir su error en retornos frente a proyectar un retorno del 0 %.</li></ol></section>
           <section><h2>Aplicación y alcance</h2><p>Para presentar una previsión, mostraría el error histórico junto al escenario. La simulación ilustra escenarios con acciones fraccionarias y excluye comisiones, impuestos y dividendos.</p></section>
         </div>
         <aside class="case-side">

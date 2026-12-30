@@ -31,12 +31,22 @@
       <section class="case-hero"><div class="wrap">
         <a class="text-link back" href="index.en.html#proyectos">All projects</a>
         <p class="eyebrow">Hospitality · Predictive models</p><h1>Hotel cancellations and spending</h1><p class="lede">Two decisions before check-in: which bookings to reconfirm and which guests to prioritize for a service offer.</p><ul class="tags"><li>Python</li><li>pandas</li><li>Logistic regression</li><li>XGBoost</li></ul>
+        <div class="actions"><a class="button primary" href="https://github.com/francescoliver/analitica-hotelera/blob/main/README.md">Read the README on GitHub</a></div>
       </div></section>
+      <section class="wrap case-results" aria-labelledby="resultados">
+        <h2 id="resultados">Key results</h2>
+        <dl>
+          <div><dt>Mean absolute spend error with XGBoost</dt><dd>€66.13</dd></div>
+          <div><dt>Error reduction versus the median</dt><dd>69.1%</dd></div>
+          <div><dt>Cancellations and no-shows detected</dt><dd>+31</dd></div>
+          <div><dt>False alarms at a 0.40 threshold</dt><dd>+38</dd></div>
+        </dl>
+        <p>The median baseline had a mean absolute error of €213.85. Changes in detections and false alarms compare the 0.40 threshold with 0.50 on the same test sample.</p>
+      </section>
       <div class="wrap case-layout">
         <div class="narrative">
           <section><p class="eyebrow">Business question</p><h2>How can the hotel act before guests arrive?</h2><p>The exercise starts with 3,500 unique bookings after removing duplicates. For each model I selected features available before check-in.</p></section>
-          <section><h2>Method</h2><ol class="method"><li>Compare logistic regression thresholds by detections and false alarms.</li><li>Train XGBoost on completed stays, keeping zero-spend guests.</li><li>Rank guests by estimated spending and simulate outreach to the top 20%.</li></ol></section>
-          <section><h2>Findings</h2><p>Spend MAE dropped from €213.85 with the median to €66.13 with XGBoost. For cancellations, lowering the threshold from 0.50 to 0.40 identified 31 additional cases and added 38 false alarms.</p></section>
+          <section><h2>Method</h2><ol class="method"><li>Check duplicates, categories and negative lead times, and use features available before check-in.</li><li>Compare the 0.40, 0.50 and 0.60 logistic regression thresholds using confusion matrices.</li><li>Estimate spend with XGBoost using completed stays, including zero-spend stays, and prioritize the top 20% by estimated spend.</li></ol></section>
           
           <section><h2>Application and scope</h2><p>I would use cancellation risk to prioritize confirmations and expected spending to segment offers. I would validate the cancellation threshold on a separate sample before adopting it.</p></section>
         </div>
